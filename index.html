@@ -200,13 +200,15 @@ footer a{color:#FFFFFF}
 .disc{border:1px solid #28404B;border-radius:12px;padding:12px 14px;margin-bottom:16px;line-height:1.55}
 footer p{margin:4px 0}
 
-/* Sticky mobile bar */
+/* Sticky mobile bar & desktop floating CTA */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px;background:#FFFFFF;box-shadow:0 -6px 20px rgba(0,0,0,.1)}
 .bar .btn{padding:11px 8px;font-size:14px}
+.sticky-cta{display:none;position:fixed;right:24px;bottom:24px;z-index:60;padding:14px 26px;font-size:15px;box-shadow:0 14px 32px rgba(154,19,48,.38)}
 
 /* Desktop */
 @media(min-width:860px){
   body{padding-bottom:0}.bar{display:none}
+  .sticky-cta{display:inline-flex}
   .wrap{padding:0 24px}.sec{padding:72px 0}
   h2{font-size:34px}.sec-head{margin-bottom:40px}
   .nav-links{display:flex}
@@ -542,8 +544,11 @@ footer p{margin:4px 0}
 <!-- Sticky mobile bar -->
 <div class="bar">
   <a class="btn btn-o" href="tel:+918879947994">📞 Call Now</a>
-  <a class="btn btn-m" href="#book">Order 30-Day Pack</a>
+  <a class="btn btn-m" href="#book">Order Now &rarr;</a>
 </div>
+
+<!-- Sticky desktop floating Order Now CTA -->
+<a class="btn btn-m pulse sticky-cta" href="#book" aria-label="Order Now - 30-Day Joint Pain Relief Shot">Order Now &rarr;</a>
 
 <script>
 /* Scroll progress & sticky header shadow */
@@ -559,6 +564,14 @@ function onScroll(){
   });
 }
 window.addEventListener('scroll',onScroll,{passive:true});
+
+/* Focus name input when clicking Order Now / #book CTAs */
+document.querySelectorAll('a[href="#book"]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var fb=document.getElementById('formBox'),nm=document.getElementById('nm');
+    if(fb&&fb.style.display!=='none'&&nm){setTimeout(function(){nm.focus({preventScroll:true});},420);}
+  });
+});
 
 /* Scroll reveal */
 var io=new IntersectionObserver(function(entries){
