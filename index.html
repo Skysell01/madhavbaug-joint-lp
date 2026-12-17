@@ -11,18 +11,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* Madhavbaug Brand Palette: maroon #9A1330 | teal #006789 | dark text #1B2A33 | soft bg #F4F9FB */
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Poppins',Arial,sans-serif;color:#1B2A33;background:#FFFFFF;line-height:1.45;overflow-x:hidden;padding-bottom:68px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;overflow-x:hidden;max-width:100%}
+body{font-family:'Poppins',Arial,sans-serif;color:#1B2A33;background:#FFFFFF;line-height:1.45;overflow-x:hidden;max-width:100%;padding-bottom:calc(70px + env(safe-area-inset-bottom))}
 img{max-width:100%;display:block}
+a,button{touch-action:manipulation}
 a{text-decoration:none;color:inherit}
+section[id]{scroll-margin-top:72px}
 .wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.hero .wrap>*,.split>*,.steps-grid>*,.testi-grid>*{min-width:0}
 h1,h2,h3{line-height:1.18;font-weight:600}
-h2{font-size:25px;color:#1B2A33}
-.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#006789;margin-bottom:8px}
-.sec{padding:48px 0}
-.sec-head{text-align:center;max-width:660px;margin:0 auto 28px}
-.sec-head p{color:#5A6B75;font-size:14px;margin-top:8px}
+h2{font-size:clamp(22px,5.6vw,28px);color:#1B2A33}
+.eyebrow{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#006789;margin-bottom:8px}
+.sec{padding:42px 0}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 24px}
+.sec-head p{color:#5A6B75;font-size:13.5px;margin-top:8px}
 .soft{background:#F4F9FB}
 
 /* Scroll progress bar */
@@ -58,14 +61,15 @@ h2{font-size:25px;color:#1B2A33}
 /* Header */
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #E3EEF2;transition:box-shadow .3s ease,background .3s ease}
 header.scrolled{box-shadow:0 8px 28px rgba(0,103,137,.1);background:rgba(255,255,255,.98)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
-.logo{display:inline-flex;align-items:center;gap:10px;flex-shrink:0}
-.logo img{height:38px;width:auto}
-.logo-fallback{display:none;align-items:center;gap:8px;font-weight:700;font-size:18px;color:#9A1330}
+.nav{display:flex;align-items:center;justify-content:space-between;height:58px;gap:10px}
+.logo{display:inline-flex;align-items:center;gap:8px;flex-shrink:0}
+.logo img{height:31px;width:auto}
+.logo-fallback{display:none;align-items:center;gap:8px;font-weight:700;font-size:17px;color:#9A1330}
 .logo-fallback i{width:10px;height:10px;border-radius:50%;background:#006789;display:inline-block}
 .nav-links{display:none;align-items:center;gap:24px;font-size:13.5px;font-weight:500;color:#3E4F59}
 .nav-links a:hover{color:#9A1330}
-.nav .btn{padding:9px 18px;font-size:13px;flex-shrink:0}
+.nav .btn{padding:8px 14px;font-size:12.5px;flex-shrink:0;white-space:nowrap}
+.hide-sm{display:none}.show-sm{display:inline}
 
 /* Hero */
 .hero{position:relative;overflow:hidden;background:linear-gradient(155deg,#F4F9FB 0%,#FFFFFF 68%);padding:28px 0 48px}
@@ -75,21 +79,21 @@ header.scrolled{box-shadow:0 8px 28px rgba(0,103,137,.1);background:rgba(255,255
 .hero .wrap{position:relative;z-index:2;display:grid;gap:26px}
 .tag{display:inline-flex;align-items:center;gap:8px;background:#FFFFFF;border:1px solid #D5E6EC;color:#006789;font-size:12px;font-weight:600;padding:6px 14px;border-radius:50px;box-shadow:0 4px 14px rgba(0,103,137,.08)}
 .dot{width:8px;height:8px;border-radius:50%;background:#2EAF6B;animation:blink 1.6s infinite}
-.hero h1{font-size:30px;margin:14px 0 12px;color:#1B2A33}
+.hero h1{font-size:clamp(25px,6.8vw,32px);margin:12px 0 10px;color:#1B2A33}
 .hero h1 span{color:#9A1330}
-.hero p.lead{font-size:14.5px;color:#364954;max-width:560px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.chips span{font-size:12px;font-weight:500;background:#FFFFFF;border:1px solid #DDEBF0;padding:6px 12px;border-radius:50px;color:#1B2A33;box-shadow:0 3px 10px rgba(0,103,137,.05)}
+.hero p.lead{font-size:14px;color:#364954;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chips span{font-size:11.5px;font-weight:500;background:#FFFFFF;border:1px solid #DDEBF0;padding:5px 10px;border-radius:50px;color:#1B2A33;box-shadow:0 3px 10px rgba(0,103,137,.05)}
 .chips span:before{content:"✓ ";color:#006789;font-weight:700}
 
 /* Hero Product Card */
-.hero-shot-box{margin-top:20px;background:#FFFFFF;border:1px solid #DCEAF0;border-radius:20px;padding:12px;box-shadow:0 16px 40px rgba(0,103,137,.12);position:relative;max-width:540px}
-.hero-shot-box img{width:100%;height:auto;border-radius:14px;object-fit:contain;background:#F9F6F4}
-.shot-caption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 6px 2px;font-size:12px;color:#4A5B65}
+.hero-shot-box{margin-top:18px;background:#FFFFFF;border:1px solid #DCEAF0;border-radius:18px;padding:8px;box-shadow:0 16px 40px rgba(0,103,137,.12);position:relative;max-width:540px}
+.hero-shot-box img{width:100%;height:auto;border-radius:12px;object-fit:contain;background:#F9F6F4}
+.shot-caption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;padding:8px 6px 2px;font-size:11.5px;color:#4A5B65}
 .shot-caption strong{color:#006789;font-weight:600}
 
 /* Lead / Order Card */
-.card{scroll-margin-top:84px;background:#FFFFFF;border-radius:20px;padding:22px 18px;box-shadow:0 18px 50px rgba(0,103,137,.16);border:1px solid #E3EEF2;position:relative;align-self:start}
+.card{scroll-margin-top:74px;background:#FFFFFF;border-radius:18px;padding:18px 15px;box-shadow:0 18px 50px rgba(0,103,137,.16);border:1px solid #E3EEF2;position:relative;align-self:start}
 .card h3{font-size:20px;color:#1B2A33}
 .card .sub{font-size:12.5px;color:#5A6B75;margin:4px 0 14px}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
@@ -101,7 +105,7 @@ header.scrolled{box-shadow:0 8px 28px rgba(0,103,137,.1);background:rgba(255,255
 .modes input:checked+label small{color:#9A1330}
 .f{margin-bottom:10px}
 .f label{display:block;font-size:12px;font-weight:500;margin-bottom:4px;color:#4A5B65}
-.f input,.f select{width:100%;font-family:inherit;font-size:14.5px;padding:11px 13px;border:1.5px solid #D5E6EC;border-radius:12px;outline:none;transition:.25s;background:#F9FCFD;color:#1B2A33}
+.f input,.f select{width:100%;font-family:inherit;font-size:16px;padding:11px 13px;border:1.5px solid #D5E6EC;border-radius:12px;outline:none;transition:.25s;background:#F9FCFD;color:#1B2A33}
 .f input:focus,.f select:focus{border-color:#006789;background:#FFFFFF;box-shadow:0 0 0 4px rgba(0,103,137,.1)}
 .f input.err,.f select.err{border-color:#D32F2F;animation:shake .35s ease}
 .card .btn{width:100%;margin-top:6px}
@@ -123,8 +127,8 @@ header.scrolled{box-shadow:0 8px 28px rgba(0,103,137,.1);background:rgba(255,255
 .stats small{display:block;text-align:center;font-size:11px;opacity:.78;margin-top:16px}
 
 /* Conditions / Relief Banner */
-.benefits-banner{background:#FFFFFF;border:1px solid #DCEAF0;border-radius:20px;padding:10px;box-shadow:0 16px 40px rgba(0,103,137,.11);overflow:hidden}
-.benefits-banner img{width:100%;height:auto;border-radius:14px;display:block}
+.benefits-banner{background:#FFFFFF;border:1px solid #DCEAF0;border-radius:16px;padding:6px;box-shadow:0 16px 40px rgba(0,103,137,.11);overflow:hidden}
+.benefits-banner img{width:100%;height:auto;border-radius:12px;display:block}
 
 /* 30-Day Pack Split Showcase */
 .split{display:grid;gap:26px;align-items:center}
@@ -168,7 +172,7 @@ header.scrolled{box-shadow:0 8px 28px rgba(0,103,137,.1);background:rgba(255,255
 .t-stars{display:flex;gap:3px;font-size:15px}
 .t-stars span{color:#F5B301}
 .t-text{font-size:13.5px;color:#3E4F59;line-height:1.6;margin-bottom:16px;flex:1}
-.t-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid #E3EEF2}
+.t-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 10px;padding-top:12px;border-top:1px solid #E3EEF2}
 .t-user{display:flex;align-items:center;gap:10px}
 .t-av{width:38px;height:38px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#006789,#004D66);color:#FFFFFF;font-size:12.5px;font-weight:600;display:flex;align-items:center;justify-content:center}
 .t-user b{display:block;font-size:13.5px;color:#1B2A33}
@@ -178,11 +182,11 @@ header.scrolled{box-shadow:0 8px 28px rgba(0,103,137,.1);background:rgba(255,255
 /* FAQ Accordion */
 .faq-list{max-width:780px;margin:0 auto;display:grid;gap:12px}
 .faq{background:#FFFFFF;border:1px solid #DCEAF0;border-radius:14px;overflow:hidden}
-.faq-btn{width:100%;text-align:left;background:none;border:0;padding:16px 18px;font-family:inherit;font-size:14.5px;font-weight:600;color:#1B2A33;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer}
+.faq-btn{width:100%;text-align:left;background:none;border:0;padding:15px 16px;font-family:inherit;font-size:14px;font-weight:600;color:#1B2A33;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer}
 .faq-btn span.plus{width:26px;height:26px;border-radius:50%;background:#F4F9FB;color:#006789;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;transition:transform .25s ease,background .25s ease}
 .faq.open .faq-btn span.plus{transform:rotate(45deg);background:#9A1330;color:#FFFFFF}
-.faq-ans{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 18px;font-size:13.5px;color:#4A5B65}
-.faq.open .faq-ans{max-height:220px;padding-bottom:16px}
+.faq-ans{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 16px;font-size:13.5px;color:#4A5B65}
+.faq.open .faq-ans{max-height:440px;padding-bottom:16px}
 
 /* CTA */
 .cta{background:linear-gradient(135deg,#9A1330,#6F0E23);color:#FFFFFF;text-align:center;padding:48px 0;position:relative;overflow:hidden}
@@ -201,21 +205,38 @@ footer a{color:#FFFFFF}
 footer p{margin:4px 0}
 
 /* Sticky mobile bar & desktop floating CTA */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px;background:#FFFFFF;box-shadow:0 -6px 20px rgba(0,0,0,.1)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);backdrop-filter:blur(10px);border-top:1px solid #E3EEF2;box-shadow:0 -6px 20px rgba(0,0,0,.09)}
 .bar .btn{padding:11px 8px;font-size:14px}
 .sticky-cta{display:none;position:fixed;right:24px;bottom:24px;z-index:60;padding:14px 26px;font-size:15px;box-shadow:0 14px 32px rgba(154,19,48,.38)}
+
+@media(max-width:859px){
+  .rv-l,.rv-r{transform:translateY(22px)}
+  .step{padding:18px 14px 16px 52px}
+  .frame-box{padding:8px;border-radius:16px}
+}
+
+/* Tablet */
+@media(min-width:600px){
+  .nav{height:64px}.logo img{height:36px}
+  .hide-sm{display:inline}.show-sm{display:none}
+  .benefits-banner{padding:10px;border-radius:20px}
+  .hero-shot-box{padding:12px;border-radius:20px}
+}
 
 /* Desktop */
 @media(min-width:860px){
   body{padding-bottom:0}.bar{display:none}
   .sticky-cta{display:inline-flex}
+  section[id]{scroll-margin-top:84px}
   .wrap{padding:0 24px}.sec{padding:72px 0}
   h2{font-size:34px}.sec-head{margin-bottom:40px}
   .nav-links{display:flex}
+  .nav .btn{padding:9px 18px;font-size:13px}
   .hero{padding:48px 0 68px}
   .hero .wrap{grid-template-columns:1.12fr .88fr;align-items:start;gap:42px}
-  .hero h1{font-size:44px}.hero p.lead{font-size:16px}
-  .card{padding:26px 24px}
+  .hero h1{font-size:44px;margin:14px 0 12px}.hero p.lead{font-size:16px}
+  .card{scroll-margin-top:84px;padding:26px 24px;border-radius:20px}
+  .f input,.f select{font-size:14.5px}
   .stat-grid{grid-template-columns:repeat(5,1fr)}.stat:last-child{grid-column:auto}
   .stat b{font-size:32px}
   .split{grid-template-columns:1fr 1fr;gap:48px}
@@ -243,7 +264,7 @@ footer p{margin:4px 0}
       <a href="#how-to-use">How to Use</a>
       <a href="#faqs">FAQs</a>
     </nav>
-    <a class="btn btn-m" href="#book">Order 30-Day Pack</a>
+    <a class="btn btn-m" href="#book"><span class="show-sm">Order Now</span><span class="hide-sm">Order 30-Day Pack</span></a>
   </div>
 </header>
 
@@ -266,7 +287,7 @@ footer p{margin:4px 0}
       <div class="hero-shot-box rv d3">
         <img src="assets/hero-joint-shot.jpg" alt="Madhavbaug Joint Pain Relief Shot 30-Day Pack with 30 Daily Shot Sachets">
         <div class="shot-caption">
-          <span><strong>30-Day Joint Recovery Pack</strong> &bull; 30 Sachets (10 g each)</span>
+          <span><strong>30-Day Joint Recovery Pack</strong> &bull; 30 Liquid Shots (15 ml each)</span>
           <span>1 Sachet Daily</span>
         </div>
       </div>
@@ -343,12 +364,12 @@ footer p{margin:4px 0}
   <div class="wrap split">
     <div class="frame-box rv-l">
       <!-- Open 30-Day Box / 30 Shot Sachets Breakdown Photo -->
-      <img src="assets/inside-30-day-pack.jpg" alt="Madhavbaug 30-Day Ayurvedic Course with Day 1-10, Day 11-20, and Day 21-30 Joint Pain Relief Shot Sachets" loading="lazy">
+      <img src="assets/inside-30-day-pack.jpg" alt="Madhavbaug 30-Day Ayurvedic Course with 30 Liquid Shots (15 ml each)" loading="lazy">
     </div>
     <div class="rv-r d1">
       <span class="eyebrow">Inside Your 30-Day Box</span>
       <h2>How 30 Days of Daily Shots Transform Joint Comfort</h2>
-      <p style="font-size:14px;color:#4A5B65;margin-top:8px">Each Madhavbaug box holds 30 individually sealed liquid/powder shot sachets so you never miss a dose and get consistent herbal absorption every single day.</p>
+      <p style="font-size:14px;color:#4A5B65;margin-top:8px">Each Madhavbaug box holds 30 individually sealed liquid shot sachets (15 ml each) so you never miss a dose and get consistent herbal absorption every single day.</p>
       <div class="timeline">
         <div class="phase maroon">
           <span>Days 1 – 7 &bull; Soothe &amp; Calm</span>
@@ -587,7 +608,7 @@ var co=new IntersectionObserver(function(entries){
     function tick(t){
       t0=t0||t;
       var p=Math.min((t-t0)/dur,1),v=Math.floor(end*(1-Math.pow(1-p,3)));
-      el.textContent=v.toLocaleString('en-US')+(p>=1?'+':'');
+      el.textContent=v.toLocaleString('en-IN')+(p>=1?'+':'');
       if(p<1)requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
