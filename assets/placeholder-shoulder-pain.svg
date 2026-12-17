@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375" width="600" height="375">
+  <rect width="600" height="375" rx="20" fill="#EDF5F8"/>
+  <rect x="16" y="16" width="568" height="343" rx="14" fill="none" stroke="#B7D7E2" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="300" cy="145" r="54" fill="#FFFFFF" stroke="#006789" stroke-width="2"/>
+  <path d="M275 162c0-20 12-34 25-34s25 14 25 34M300 112v16" fill="none" stroke="#9A1330" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="277" cy="144" r="7" fill="#9A1330" opacity="0.35"/>
+  <circle cx="323" cy="144" r="7" fill="#9A1330" opacity="0.35"/>
+  <rect x="155" y="232" width="290" height="32" rx="16" fill="#FFFFFF" stroke="#006789" stroke-width="1.5"/>
+  <text x="300" y="253" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="12" font-weight="700" fill="#006789">IMAGE PLACEHOLDER (600 x 375)</text>
+  <text x="300" y="290" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="13" font-weight="500" fill="#4A5B65">Shoulder, Neck &amp; Stiffness Relief Photo</text>
+  <text x="300" y="312" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11.5" fill="#6D7E88">assets/placeholder-shoulder-pain.svg</text>
+</svg>

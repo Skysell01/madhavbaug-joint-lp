@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+  <rect width="720" height="520" rx="24" fill="#F4F9FB"/>
+  <rect x="20" y="20" width="680" height="480" rx="18" fill="none" stroke="#B7D7E2" stroke-width="2" stroke-dasharray="9 7"/>
+  <!-- 3 Sachet row visual -->
+  <g transform="translate(135,105)">
+    <rect x="0" y="15" width="120" height="190" rx="12" fill="#006789" opacity="0.22" stroke="#006789" stroke-width="2"/>
+    <text x="60" y="108" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="13" font-weight="700" fill="#006789">DAY 1–10</text>
+    <text x="60" y="128" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" fill="#4A5B65">10 Sachets</text>
+  </g>
+  <g transform="translate(300,90)">
+    <rect x="0" y="15" width="120" height="190" rx="12" fill="#9A1330" opacity="0.18" stroke="#9A1330" stroke-width="2"/>
+    <text x="60" y="108" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="13" font-weight="700" fill="#9A1330">DAY 11–20</text>
+    <text x="60" y="128" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" fill="#4A5B65">10 Sachets</text>
+  </g>
+  <g transform="translate(465,105)">
+    <rect x="0" y="15" width="120" height="190" rx="12" fill="#006789" opacity="0.22" stroke="#006789" stroke-width="2"/>
+    <text x="60" y="108" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="13" font-weight="700" fill="#006789">DAY 21–30</text>
+    <text x="60" y="128" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="11" fill="#4A5B65">10 Sachets</text>
+  </g>
+  <rect x="200" y="360" width="320" height="36" rx="18" fill="#FFFFFF" stroke="#9A1330" stroke-width="1.5"/>
+  <text x="360" y="383" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="13" font-weight="700" fill="#9A1330" letter-spacing="1">IMAGE PLACEHOLDER (720 x 520)</text>
+  <text x="360" y="424" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="500" fill="#4A5B65">Replace with 30-Sachet Open Box / Pack Flat-Lay Image</text>
+  <text x="360" y="446" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="12" fill="#6D7E88">File: assets/placeholder-sachet-pack.svg</text>
+</svg>

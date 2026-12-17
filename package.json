@@ -1,0 +1,16 @@
+{
+  "name": "madhavbaug-joint-shot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Madhavbaug Joint Pain Relief Shot - 30-Day Sachet Landing Page",
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "build": "node scripts/build.mjs",
+    "preview": "serve dist -l 4173",
+    "deploy": "vercel",
+    "deploy:prod": "vercel --prod"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

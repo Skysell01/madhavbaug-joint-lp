@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+  <rect width="720" height="480" rx="24" fill="#F8FBFC"/>
+  <rect x="20" y="20" width="680" height="440" rx="18" fill="none" stroke="#B7D7E2" stroke-width="2" stroke-dasharray="9 7"/>
+  <!-- Glass + Sachet pouring illustration -->
+  <rect x="220" y="105" width="90" height="145" rx="12" fill="#9A1330" opacity="0.2" stroke="#9A1330" stroke-width="2.5" transform="rotate(-12 265 177)"/>
+  <text x="265" y="182" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="12" font-weight="700" fill="#9A1330" transform="rotate(-12 265 177)">SHOT</text>
+  <path d="M325 170c22 4 36 18 42 42" fill="none" stroke="#006789" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <path d="M385 160h95l-12 115h-71z" fill="#006789" opacity="0.16" stroke="#006789" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="200" y="325" width="320" height="36" rx="18" fill="#FFFFFF" stroke="#006789" stroke-width="1.5"/>
+  <text x="360" y="348" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="13" font-weight="700" fill="#006789" letter-spacing="1">IMAGE PLACEHOLDER (720 x 480)</text>
+  <text x="360" y="390" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="500" fill="#4A5B65">Replace with Daily Shot Preparation / Consumption Photo</text>
+  <text x="360" y="412" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="12" fill="#6D7E88">File: assets/placeholder-how-to-use.svg</text>
+</svg>
